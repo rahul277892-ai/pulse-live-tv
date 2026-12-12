@@ -1,0 +1,11 @@
+<resources>
+    <color name="brand_red">#FF3557</color>
+    <color name="brand_red_dark">#A91E38</color>
+    <color name="brand_gold">#FFC857</color>
+    <color name="background">#090B12</color>
+    <color name="surface">#151925</color>
+    <color name="surface_high">#202437</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#AEB4C7</color>
+    <color name="white">#FFFFFF</color>
+</resources>

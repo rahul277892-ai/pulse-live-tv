@@ -1,0 +1,18 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_search"
+        android:title="@string/search_channels"
+        android:icon="@drawable/ic_search"
+        app:actionViewClass="androidx.appcompat.widget.SearchView"
+        app:showAsAction="ifRoom|collapseActionView" />
+    <item
+        android:id="@+id/action_playlist"
+        android:title="@string/add_playlist"
+        android:icon="@drawable/ic_playlist"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/action_support"
+        android:title="@string/contact_support"
+        app:showAsAction="never" />
+</menu>

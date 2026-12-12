@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Pulse Live TV</string>
+    <string name="add_playlist">Add Playlist</string>
+    <string name="playlist_url_hint">M3U playlist URL</string>
+    <string name="update">Update</string>
+    <string name="search_channels">Search channels</string>
+    <string name="contact_support">Contact Support</string>
+    <string name="invalid_url">Enter a valid HTTP or HTTPS URL</string>
+    <string name="load_failed">Could not load playlist</string>
+    <string name="no_channels_found">No channels found in this playlist</string>
+    <string name="no_matches">No channels match this filter</string>
+</resources>
