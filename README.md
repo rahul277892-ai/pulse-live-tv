@@ -15,6 +15,10 @@ Pulse Live TV is a native Android IPTV player for M3U/M3U8 playlists.
 
 Open the app, tap **Add Playlist**, and enter a playlist URL that you are authorized to use. The app does not bundle or host copyrighted TV streams.
 
+## Install
+
+Download [Pulse Live TV for Android](downloads/Pulse-Live-TV.apk), open the downloaded APK on your device, and allow installation when Android prompts you.
+
 ## Build
 
 Requirements: Android Studio, JDK 17 or newer, and Android SDK 35.
